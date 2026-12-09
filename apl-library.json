@@ -1,20 +1,20 @@
 {
-  "name": "django_click",
-  "package": "django-click",
-  "version": "1.0.0",
-  "title": "مكتبة django_click — مكتبة djclick للغة APL للغة APL",
-  "description": "مكتبة djclick للغة APL. كلمات عربية للغة APL تلف حزمة djclick.",
-  "entry": "django_click_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "django-click"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "django_click"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-django_click"
+ "name": "django_click",
+ "package": "django-click",
+ "version": "1.0.0",
+ "title": "مكتبة django_click للغة APL",
+ "description": "مكتبة djclick للغة APL. كلمات عربية للغة APL تلف حزمة djclick.",
+ "entry": "django_click_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "django-click"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "django_click"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-django_click"
 }
