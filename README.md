@@ -1,3 +1,5 @@
+Last updated: 2026-12-05
+
 # مكتبة django_click للغة APL
 
 مكتبة djclick للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `djclick`.
